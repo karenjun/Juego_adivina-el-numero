@@ -1,0 +1,35 @@
+/* ===============================
+   * ESTILOS PARA EL JUEGO
+   =============================== */
+
+/* Centrar todo el contenido en pantalla */
+body {
+  display: flex;               /* activa flexbox */
+  justify-content: center;     /* centra horizontalmente */
+  align-items: center;         /* centra verticalmente */
+  min-height: 100vh;           /* ocupa toda la altura de la ventana */
+  margin: 0;                   /* elimina márgenes por defecto */
+ 
+  
+
+  /* Personaliza aquí */
+  font-family: Arial, sans-serif;   /* tipografía */
+  background-color: #751094;      /* color de fondo */
+  color: #333;                    /* color de texto */
+}
+
+
+
+
+/* Estilo específico para el div del historial */
+#historial {
+  text-align: center;          /* centra el texto dentro del div */
+  font-size: 1.5rem;           /* tamaño de fuente */
+  padding: 20px;               /* espacio interno */
+  border-radius: 8px;          /* esquinas redondeadas */
+  background-color: #ffffff;   /* fondo del cuadro */
+  color: #000000;              /* color del texto */
+}
+
+
+
